@@ -34,11 +34,11 @@ import (
 
 // Regular expressions for ER diagram parsing
 var (
-	erEntityBlockRe    = regexp.MustCompile(`^(\S+)\s*\{$`)
-	erAttributeRe      = regexp.MustCompile(`^(\S+)\s+(\S+)(?:\s+(.+))?$`)
-	erRelationshipRe   = regexp.MustCompile(`^(\S+)\s+([|o}{]+(?:--|\.\.)[|o}{]+)\s+(\S+)\s*:\s*(.+)$`)
-	erCardinalityRe    = regexp.MustCompile(`^([|o}{]+)(--|\.\.?)([|o}{]+)$`)
-	erCommentRe        = regexp.MustCompile(`"([^"]*)"`)
+	erEntityBlockRe  = regexp.MustCompile(`^(\S+)\s*\{$`)
+	erAttributeRe    = regexp.MustCompile(`^(\S+)\s+(\S+)(?:\s+(.+))?$`)
+	erRelationshipRe = regexp.MustCompile(`^(\S+)\s+([|o}{]+(?:--|\.\.)[|o}{]+)\s+(\S+)\s*:\s*(.+)$`)
+	erCardinalityRe  = regexp.MustCompile(`^([|o}{]+)(--|\.\.?)([|o}{]+)$`)
+	erCommentRe      = regexp.MustCompile(`"([^"]*)"`)
 )
 
 // ParseErDiagram parses a Mermaid ER diagram.

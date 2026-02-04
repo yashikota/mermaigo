@@ -58,22 +58,22 @@ type MermaidNode struct {
 type NodeShape string
 
 const (
-	ShapeRectangle      NodeShape = "rectangle"     // [text]
-	ShapeRounded        NodeShape = "rounded"       // (text)
-	ShapeDiamond        NodeShape = "diamond"       // {text}
-	ShapeStadium        NodeShape = "stadium"       // ([text])
-	ShapeCircle         NodeShape = "circle"        // ((text))
-	ShapeSubroutine     NodeShape = "subroutine"    // [[text]] — double-bordered rectangle
-	ShapeDoubleCircle   NodeShape = "doublecircle"  // (((text))) — concentric circles
-	ShapeHexagon        NodeShape = "hexagon"       // {{text}} — six-sided polygon
-	ShapeCylinder       NodeShape = "cylinder"      // [(text)] — database cylinder
-	ShapeAsymmetric     NodeShape = "asymmetric"    // >text] — flag/banner shape
-	ShapeTrapezoid      NodeShape = "trapezoid"     // [/text\] — wider bottom
-	ShapeTrapezoidAlt   NodeShape = "trapezoid-alt" // [\text/] — wider top
-	ShapeParallelogram  NodeShape = "parallelogram"
+	ShapeRectangle        NodeShape = "rectangle"     // [text]
+	ShapeRounded          NodeShape = "rounded"       // (text)
+	ShapeDiamond          NodeShape = "diamond"       // {text}
+	ShapeStadium          NodeShape = "stadium"       // ([text])
+	ShapeCircle           NodeShape = "circle"        // ((text))
+	ShapeSubroutine       NodeShape = "subroutine"    // [[text]] — double-bordered rectangle
+	ShapeDoubleCircle     NodeShape = "doublecircle"  // (((text))) — concentric circles
+	ShapeHexagon          NodeShape = "hexagon"       // {{text}} — six-sided polygon
+	ShapeCylinder         NodeShape = "cylinder"      // [(text)] — database cylinder
+	ShapeAsymmetric       NodeShape = "asymmetric"    // >text] — flag/banner shape
+	ShapeTrapezoid        NodeShape = "trapezoid"     // [/text\] — wider bottom
+	ShapeTrapezoidAlt     NodeShape = "trapezoid-alt" // [\text/] — wider top
+	ShapeParallelogram    NodeShape = "parallelogram"
 	ShapeParallelogramAlt NodeShape = "parallelogram-alt"
-	ShapeStateStart     NodeShape = "state-start"   // [*] — filled circle (start pseudostate)
-	ShapeStateEnd       NodeShape = "state-end"     // [*] — bullseye circle (end pseudostate)
+	ShapeStateStart       NodeShape = "state-start" // [*] — filled circle (start pseudostate)
+	ShapeStateEnd         NodeShape = "state-end"   // [*] — bullseye circle (end pseudostate)
 )
 
 // MermaidEdge represents a connection between two nodes.
@@ -236,7 +236,7 @@ const (
 
 // BlockDivider represents a divider within a block (else/and).
 type BlockDivider struct {
-	Index int    // Message index where the divider appears
+	Index int // Message index where the divider appears
 	Label string
 }
 

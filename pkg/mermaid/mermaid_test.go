@@ -157,12 +157,12 @@ func TestRender_ErDiagram(t *testing.T) {
 func TestRender_WithOptions(t *testing.T) {
 	input := "graph TD\n  A --> B"
 	opts := &RenderOptions{
-		Bg:          "#1a1b26",
-		Fg:          "#a9b1d6",
-		Font:        "Helvetica",
-		Transparent: true,
-		Padding:     50,
-		NodeSpacing: 30,
+		Bg:           "#1a1b26",
+		Fg:           "#a9b1d6",
+		Font:         "Helvetica",
+		Transparent:  true,
+		Padding:      50,
+		NodeSpacing:  30,
 		LayerSpacing: 50,
 	}
 

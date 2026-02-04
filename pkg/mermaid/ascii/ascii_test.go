@@ -55,8 +55,8 @@ func TestCanvasSetGet(t *testing.T) {
 	}
 
 	// Out of bounds should be safe
-	c.Set(-1, 0, 'Y')      // Should not panic
-	c.Set(100, 0, 'Z')     // Should not panic
+	c.Set(-1, 0, 'Y')  // Should not panic
+	c.Set(100, 0, 'Z') // Should not panic
 	if c.Get(-1, 0) != ' ' {
 		t.Error("Out of bounds Get should return space")
 	}

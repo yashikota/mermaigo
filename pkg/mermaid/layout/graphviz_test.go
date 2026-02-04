@@ -23,10 +23,10 @@ func TestDefaultLayoutOptions(t *testing.T) {
 
 func TestEstimateNodeSize(t *testing.T) {
 	tests := []struct {
-		name     string
-		label    string
-		shape    types.NodeShape
-		minWidth float64
+		name      string
+		label     string
+		shape     types.NodeShape
+		minWidth  float64
 		minHeight float64
 	}{
 		{
@@ -164,10 +164,10 @@ func TestClipToCircleBoundary(t *testing.T) {
 	cx, cy, r := 100.0, 100.0, 50.0
 
 	tests := []struct {
-		name   string
-		point  types.Point
-		wantX  float64
-		wantY  float64
+		name  string
+		point types.Point
+		wantX float64
+		wantY float64
 	}{
 		{
 			name:  "point on right",

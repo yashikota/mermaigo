@@ -28,14 +28,14 @@ import (
 
 // Regular expressions for class diagram parsing
 var (
-	namespaceStartRe   = regexp.MustCompile(`^namespace\s+(\S+)\s*\{$`)
-	classBlockStartRe  = regexp.MustCompile(`^class\s+(\S+?)(?:\s*~(\w+)~)?\s*\{$`)
-	classOnlyRe        = regexp.MustCompile(`^class\s+(\S+?)(?:\s*~(\w+)~)?\s*$`)
-	inlineAnnotRe      = regexp.MustCompile(`^class\s+(\S+?)\s*\{\s*<<(\w+)>>\s*\}$`)
-	annotationRe       = regexp.MustCompile(`^<<(\w+)>>$`)
-	inlineAttrRe       = regexp.MustCompile(`^(\S+?)\s*:\s*(.+)$`)
+	namespaceStartRe    = regexp.MustCompile(`^namespace\s+(\S+)\s*\{$`)
+	classBlockStartRe   = regexp.MustCompile(`^class\s+(\S+?)(?:\s*~(\w+)~)?\s*\{$`)
+	classOnlyRe         = regexp.MustCompile(`^class\s+(\S+?)(?:\s*~(\w+)~)?\s*$`)
+	inlineAnnotRe       = regexp.MustCompile(`^class\s+(\S+?)\s*\{\s*<<(\w+)>>\s*\}$`)
+	annotationRe        = regexp.MustCompile(`^<<(\w+)>>$`)
+	inlineAttrRe        = regexp.MustCompile(`^(\S+?)\s*:\s*(.+)$`)
 	classRelationshipRe = regexp.MustCompile(`^(\S+?)\s+(?:"([^"]*?)"\s+)?(<\|--|<\|\.\.|\*--|o--|-->|--\*|--o|--|\.\.>|\.\.\|>|--)\s+(?:"([^"]*?)"\s+)?(\S+?)(?:\s*:\s*(.+))?$`)
-	memberMethodRe     = regexp.MustCompile(`^(.+?)\(([^)]*)\)(?:\s*(.+))?$`)
+	memberMethodRe      = regexp.MustCompile(`^(.+?)\(([^)]*)\)(?:\s*(.+))?$`)
 )
 
 // ParseClassDiagram parses a Mermaid class diagram.

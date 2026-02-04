@@ -102,7 +102,7 @@ func LayoutFlowchart(graph *types.MermaidGraph, opts *LayoutOptions) (*types.Pos
 				return nil, fmt.Errorf("failed to create node %s: %w", id, err)
 			}
 			gNode.SetLabel(node.Label)
-			gNode.SetWidth(size.X / 72.0)  // Convert to inches
+			gNode.SetWidth(size.X / 72.0) // Convert to inches
 			gNode.SetHeight(size.Y / 72.0)
 			gNode.SetShape(cgraph.BoxShape) // Use box for layout
 			gNode.SetFixedSize(true)

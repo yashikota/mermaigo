@@ -94,11 +94,11 @@ type PositionedNote struct {
 
 // SequenceLayoutOptions configures sequence diagram layout.
 type SequenceLayoutOptions struct {
-	Padding        float64 // Canvas padding
-	ActorWidth     float64 // Width of actor boxes
-	ActorHeight    float64 // Height of actor boxes
-	ActorSpacing   float64 // Horizontal spacing between actors
-	MessageHeight  float64 // Vertical space per message
+	Padding         float64 // Canvas padding
+	ActorWidth      float64 // Width of actor boxes
+	ActorHeight     float64 // Height of actor boxes
+	ActorSpacing    float64 // Horizontal spacing between actors
+	MessageHeight   float64 // Vertical space per message
 	ActivationWidth float64 // Width of activation boxes
 }
 

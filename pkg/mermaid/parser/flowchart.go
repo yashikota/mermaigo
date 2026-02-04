@@ -22,18 +22,18 @@ import (
 
 // Regular expressions for parsing
 var (
-	headerRe         = regexp.MustCompile(`(?i)^(?:graph|flowchart)\s+(TD|TB|LR|BT|RL)\s*$`)
-	stateDiagramRe   = regexp.MustCompile(`(?i)^stateDiagram(-v2)?\s*$`)
-	classDefRe       = regexp.MustCompile(`^classDef\s+(\w+)\s+(.+)$`)
-	classAssignRe    = regexp.MustCompile(`^class\s+([\w,-]+)\s+(\w+)$`)
-	styleRe          = regexp.MustCompile(`^style\s+([\w,-]+)\s+(.+)$`)
-	directionRe      = regexp.MustCompile(`(?i)^direction\s+(TD|TB|LR|BT|RL)\s*$`)
-	subgraphRe       = regexp.MustCompile(`^subgraph\s+(.+)$`)
+	headerRe          = regexp.MustCompile(`(?i)^(?:graph|flowchart)\s+(TD|TB|LR|BT|RL)\s*$`)
+	stateDiagramRe    = regexp.MustCompile(`(?i)^stateDiagram(-v2)?\s*$`)
+	classDefRe        = regexp.MustCompile(`^classDef\s+(\w+)\s+(.+)$`)
+	classAssignRe     = regexp.MustCompile(`^class\s+([\w,-]+)\s+(\w+)$`)
+	styleRe           = regexp.MustCompile(`^style\s+([\w,-]+)\s+(.+)$`)
+	directionRe       = regexp.MustCompile(`(?i)^direction\s+(TD|TB|LR|BT|RL)\s*$`)
+	subgraphRe        = regexp.MustCompile(`^subgraph\s+(.+)$`)
 	subgraphBracketRe = regexp.MustCompile(`^([\w-]+)\s*\[(.+)\]$`)
-	compositeStateRe = regexp.MustCompile(`^state\s+(?:"([^"]+)"\s+as\s+)?(\w+)\s*\{$`)
-	stateAliasRe     = regexp.MustCompile(`^state\s+"([^"]+)"\s+as\s+(\w+)\s*$`)
-	transitionRe     = regexp.MustCompile(`^(\[\*\]|[\w-]+)\s*(-->)\s*(\[\*\]|[\w-]+)(?:\s*:\s*(.+))?$`)
-	stateDescRe      = regexp.MustCompile(`^([\w-]+)\s*:\s*(.+)$`)
+	compositeStateRe  = regexp.MustCompile(`^state\s+(?:"([^"]+)"\s+as\s+)?(\w+)\s*\{$`)
+	stateAliasRe      = regexp.MustCompile(`^state\s+"([^"]+)"\s+as\s+(\w+)\s*$`)
+	transitionRe      = regexp.MustCompile(`^(\[\*\]|[\w-]+)\s*(-->)\s*(\[\*\]|[\w-]+)(?:\s*:\s*(.+))?$`)
+	stateDescRe       = regexp.MustCompile(`^([\w-]+)\s*:\s*(.+)$`)
 )
 
 // Arrow regex — matches all arrow operators with optional labels.
@@ -198,9 +198,9 @@ func parseFlowchart(lines []string) (*types.MermaidGraph, error) {
 			}
 
 			sg := &types.MermaidSubgraph{
-				ID:      id,
-				Label:   label,
-				NodeIDs: []string{},
+				ID:       id,
+				Label:    label,
+				NodeIDs:  []string{},
 				Children: []*types.MermaidSubgraph{},
 			}
 			subgraphStack = append(subgraphStack, sg)
@@ -277,9 +277,9 @@ func parseStateDiagram(lines []string) (*types.MermaidGraph, error) {
 			}
 			id := m[2]
 			sg := &types.MermaidSubgraph{
-				ID:      id,
-				Label:   label,
-				NodeIDs: []string{},
+				ID:       id,
+				Label:    label,
+				NodeIDs:  []string{},
 				Children: []*types.MermaidSubgraph{},
 			}
 			compositeStack = append(compositeStack, sg)

@@ -33,22 +33,22 @@ const (
 
 // Node shape constants
 const (
-	ShapeRectangle      = types.ShapeRectangle
-	ShapeRounded        = types.ShapeRounded
-	ShapeDiamond        = types.ShapeDiamond
-	ShapeStadium        = types.ShapeStadium
-	ShapeCircle         = types.ShapeCircle
-	ShapeSubroutine     = types.ShapeSubroutine
-	ShapeDoubleCircle   = types.ShapeDoubleCircle
-	ShapeHexagon        = types.ShapeHexagon
-	ShapeCylinder       = types.ShapeCylinder
-	ShapeAsymmetric     = types.ShapeAsymmetric
-	ShapeTrapezoid      = types.ShapeTrapezoid
-	ShapeTrapezoidAlt   = types.ShapeTrapezoidAlt
-	ShapeParallelogram  = types.ShapeParallelogram
+	ShapeRectangle        = types.ShapeRectangle
+	ShapeRounded          = types.ShapeRounded
+	ShapeDiamond          = types.ShapeDiamond
+	ShapeStadium          = types.ShapeStadium
+	ShapeCircle           = types.ShapeCircle
+	ShapeSubroutine       = types.ShapeSubroutine
+	ShapeDoubleCircle     = types.ShapeDoubleCircle
+	ShapeHexagon          = types.ShapeHexagon
+	ShapeCylinder         = types.ShapeCylinder
+	ShapeAsymmetric       = types.ShapeAsymmetric
+	ShapeTrapezoid        = types.ShapeTrapezoid
+	ShapeTrapezoidAlt     = types.ShapeTrapezoidAlt
+	ShapeParallelogram    = types.ShapeParallelogram
 	ShapeParallelogramAlt = types.ShapeParallelogramAlt
-	ShapeStateStart     = types.ShapeStateStart
-	ShapeStateEnd       = types.ShapeStateEnd
+	ShapeStateStart       = types.ShapeStateStart
+	ShapeStateEnd         = types.ShapeStateEnd
 )
 
 // Edge style constants
@@ -143,12 +143,12 @@ type (
 
 // ER diagram constants
 const (
-	ErKeyPrimary        = types.ErKeyPrimary
-	ErKeyForeign        = types.ErKeyForeign
-	ErKeyUnique         = types.ErKeyUnique
-	ErCardinalityOne    = types.ErCardinalityOne
-	ErCardinalityZeroOne = types.ErCardinalityZeroOne
-	ErCardinalityMany    = types.ErCardinalityMany
+	ErKeyPrimary          = types.ErKeyPrimary
+	ErKeyForeign          = types.ErKeyForeign
+	ErKeyUnique           = types.ErKeyUnique
+	ErCardinalityOne      = types.ErCardinalityOne
+	ErCardinalityZeroOne  = types.ErCardinalityZeroOne
+	ErCardinalityMany     = types.ErCardinalityMany
 	ErCardinalityZeroMany = types.ErCardinalityZeroMany
 )
 

@@ -100,13 +100,13 @@ func TestParseSequenceDiagram_BasicMessage(t *testing.T) {
 
 func TestParseSequenceDiagram_ActorDeclaration(t *testing.T) {
 	tests := []struct {
-		name        string
-		input       []string
-		wantActors  int
-		actorIdx    int
-		wantID      string
-		wantLabel   string
-		wantType    types.ActorType
+		name       string
+		input      []string
+		wantActors int
+		actorIdx   int
+		wantID     string
+		wantLabel  string
+		wantType   types.ActorType
 	}{
 		{
 			name:       "participant without alias",

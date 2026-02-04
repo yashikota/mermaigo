@@ -264,10 +264,10 @@ func TestParseErDiagram_CardinalityParsing(t *testing.T) {
 	// Due to ASCII ordering (o < { < | < }), some cardinality notations may not
 	// be recognized. The tests below use notations that the parser correctly handles.
 	tests := []struct {
-		name    string
-		input   string
-		wantC1  types.ErCardinality
-		wantC2  types.ErCardinality
+		name   string
+		input  string
+		wantC1 types.ErCardinality
+		wantC2 types.ErCardinality
 	}{
 		{
 			name:   "|| exactly one both sides",

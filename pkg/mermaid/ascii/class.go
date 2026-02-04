@@ -35,10 +35,10 @@ func RenderClassAscii(diagram *types.ClassDiagram, opts *ClassRenderOptions) str
 
 	// Calculate max width for each class
 	type classBox struct {
-		class    *types.ClassNode
-		width    int
-		lines    []string
-		x, y     int
+		class *types.ClassNode
+		width int
+		lines []string
+		x, y  int
 	}
 
 	boxes := make([]*classBox, len(diagram.Classes))

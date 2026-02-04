@@ -13,20 +13,20 @@ type SequenceRenderOptions struct {
 
 // AsciiSequenceDiagram represents the ASCII rendering state for a sequence diagram.
 type AsciiSequenceDiagram struct {
-	Actors    []AsciiActor
-	Messages  []AsciiMessage
-	ActorMap  map[string]int // actor ID -> index
-	Width     int
-	Height    int
-	UseAscii  bool
+	Actors   []AsciiActor
+	Messages []AsciiMessage
+	ActorMap map[string]int // actor ID -> index
+	Width    int
+	Height   int
+	UseAscii bool
 }
 
 // AsciiActor represents an actor in ASCII rendering.
 type AsciiActor struct {
-	ID       string
-	Label    string
-	X        int // X coordinate (character position)
-	Width    int // Box width
+	ID    string
+	Label string
+	X     int // X coordinate (character position)
+	Width int // Box width
 }
 
 // AsciiMessage represents a message in ASCII rendering.

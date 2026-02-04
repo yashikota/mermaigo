@@ -103,21 +103,21 @@ type InputSubgraph struct {
 
 // Config holds ASCII rendering configuration.
 type Config struct {
-	GraphDirection  string // "TD" or "LR"
+	GraphDirection   string // "TD" or "LR"
 	BoxBorderPadding int    // Padding inside boxes
-	PaddingX        int    // Horizontal spacing between nodes
-	PaddingY        int    // Vertical spacing between nodes
-	UseAscii        bool   // true = ASCII only, false = Unicode
+	PaddingX         int    // Horizontal spacing between nodes
+	PaddingY         int    // Vertical spacing between nodes
+	UseAscii         bool   // true = ASCII only, false = Unicode
 }
 
 // DefaultConfig returns the default ASCII rendering configuration.
 func DefaultConfig() Config {
 	return Config{
-		GraphDirection:  "TD",
+		GraphDirection:   "TD",
 		BoxBorderPadding: 1,
-		PaddingX:        3,
-		PaddingY:        2,
-		UseAscii:        false,
+		PaddingX:         3,
+		PaddingY:         2,
+		UseAscii:         false,
 	}
 }
 

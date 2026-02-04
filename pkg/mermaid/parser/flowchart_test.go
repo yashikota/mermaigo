@@ -143,10 +143,10 @@ func TestParseMermaid_NodeShapes(t *testing.T) {
 
 func TestParseMermaid_EdgeStyles(t *testing.T) {
 	tests := []struct {
-		name          string
-		input         string
-		wantStyle     types.EdgeStyle
-		wantArrowEnd  bool
+		name           string
+		input          string
+		wantStyle      types.EdgeStyle
+		wantArrowEnd   bool
 		wantArrowStart bool
 	}{
 		{
