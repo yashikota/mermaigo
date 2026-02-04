@@ -207,8 +207,12 @@ func RenderText(text string, opts *TextRenderOptions) (string, error) {
 		return renderFlowchartAscii(text, opts)
 	case DiagramTypeSequence:
 		return renderSequenceDiagramAscii(text, opts)
+	case DiagramTypeClass:
+		return renderClassDiagramAscii(text, opts)
+	case DiagramTypeER:
+		return renderErDiagramAscii(text, opts)
 	default:
-		// For now, only flowcharts and sequence diagrams support ASCII rendering
+		// For now, only flowcharts, sequence, class, and ER diagrams support ASCII rendering
 		return renderFlowchartAscii(text, opts)
 	}
 }
@@ -276,6 +280,54 @@ func renderSequenceDiagramAscii(text string, opts *TextRenderOptions) (string, e
 		seqOpts.UseAscii = opts.UseAscii
 	}
 	return ascii.RenderSequenceAscii(diagram, seqOpts), nil
+}
+
+func renderClassDiagramAscii(text string, opts *TextRenderOptions) (string, error) {
+	// 1. Preprocess: strip leading/trailing whitespace, filter comments
+	var lines []string
+	for _, line := range strings.Split(text, "\n") {
+		// Also split by semicolons
+		for _, part := range strings.Split(line, ";") {
+			part = strings.TrimSpace(part)
+			if part != "" && !strings.HasPrefix(part, "%%") {
+				lines = append(lines, part)
+			}
+		}
+	}
+
+	// 2. Parse
+	diagram := parser.ParseClassDiagram(lines)
+
+	// 3. Render to ASCII
+	classOpts := &ascii.ClassRenderOptions{}
+	if opts != nil {
+		classOpts.UseAscii = opts.UseAscii
+	}
+	return ascii.RenderClassAscii(diagram, classOpts), nil
+}
+
+func renderErDiagramAscii(text string, opts *TextRenderOptions) (string, error) {
+	// 1. Preprocess: strip leading/trailing whitespace, filter comments
+	var lines []string
+	for _, line := range strings.Split(text, "\n") {
+		// Also split by semicolons
+		for _, part := range strings.Split(line, ";") {
+			part = strings.TrimSpace(part)
+			if part != "" && !strings.HasPrefix(part, "%%") {
+				lines = append(lines, part)
+			}
+		}
+	}
+
+	// 2. Parse
+	diagram := parser.ParseErDiagram(lines)
+
+	// 3. Render to ASCII
+	erOpts := &ascii.ErRenderOptions{}
+	if opts != nil {
+		erOpts.UseAscii = opts.UseAscii
+	}
+	return ascii.RenderErAscii(diagram, erOpts), nil
 }
 
 // convertToAsciiInput converts a MermaidGraph to ascii.InputGraph.
