@@ -18,7 +18,7 @@ No JavaScript runtime required - parse, layout, and render Mermaid diagrams enti
 ### CLI Tool
 
 ```bash
-go install github.com/yashikota/mermaigo/cmd/mermaigo@latest
+go install github.com/yashikota/mermaigo@latest
 ```
 
 ### Library
